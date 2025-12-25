@@ -1,0 +1,910 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\fruit\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\fruit\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\interfaces\\ilayoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\interfaces\\ilayoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewmodels\\product\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewmodels\\product\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewmodels\\product\\productspageuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewmodels\\product\\productspageuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewmodels\\product\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewmodels\\product\\categoryuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\heroviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\heroviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\fruitviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\fruitviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewmodels\\slider\\sliderinfouivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewmodels\\slider\\sliderinfouivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\hero\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\hero\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\tastimonialviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\tastimonialviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\sliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\sliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\models\\sliderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\models\\sliderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\bestsaler\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\bestsaler\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\bestsalerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\bestsalerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\vesitableviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\vesitableviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\featureviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\featureviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\featuresectionviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\featuresectionviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\factviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\factviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\viewcomponents\\bannerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\viewcomponents\\bannerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\featuresection\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\featuresection\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\fact\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\fact\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\tastimonial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\tastimonial\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\banner\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\banner\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\feature\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\feature\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\shared\\components\\vesitable\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\shared\\components\\vesitable\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\migrations\\20251224141327_addsettingstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\migrations\\20251224141327_addsettingstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|c:\\users\\classtime\\desktop\\sdproject\\tempcomponent\\mvcprac\\migrations\\20251224104831_new migreationss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4BCBD0-8AAE-4DED-92D0-33D097AF703F}|MvcPrac\\MvcPrac.csproj|solutionrelative:mvcprac\\migrations\\20251224104831_new migreationss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ProductCard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\_ProductCard.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\_ProductCard.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\_ProductCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T14:34:29.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251225143241_AddProductImagesRelation.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs",
+              "RelativeToolTip": "MvcPrac\\Migrations\\20251225143241_AddProductImagesRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:32:41.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\ProductUIVM.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewModels\\Product\\ProductUIVM.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\ProductUIVM.cs",
+              "RelativeToolTip": "MvcPrac\\ViewModels\\Product\\ProductUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:17:52.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\ProductImage.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:06:21.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Product.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:50:32.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Category.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:48:52.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILayoutService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ILayoutService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\Interfaces\\ILayoutService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ILayoutService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\Interfaces\\ILayoutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:17:06.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:21:36.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Fruit\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Fruit\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Fruit\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Fruit\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:14:52.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T13:42:27.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductsPageUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\ProductsPageUIVM.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewModels\\Product\\ProductsPageUIVM.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\ProductsPageUIVM.cs",
+              "RelativeToolTip": "MvcPrac\\ViewModels\\Product\\ProductsPageUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:18:10.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\CategoryUIVM.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewModels\\Product\\CategoryUIVM.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Product\\CategoryUIVM.cs",
+              "RelativeToolTip": "MvcPrac\\ViewModels\\Product\\CategoryUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:18:02.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HeroViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\HeroViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\HeroViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\HeroViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\HeroViewComponent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T14:42:55.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\ProductService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAjwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:21:41.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FruitViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FruitViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\FruitViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FruitViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\FruitViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:04:59.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Program.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Program.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Program.cs",
+              "RelativeToolTip": "MvcPrac\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:44:22.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T13:58:34.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251225141138_AddProductAndCategoryTRables.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs",
+              "RelativeToolTip": "MvcPrac\\Migrations\\20251225141138_AddProductAndCategoryTRables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:11:38.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MvcPrac\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:42:47.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MvcPrac\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:49:34.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HeaderViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\HeaderViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\HeaderViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:26:02.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SliderInfoUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "RelativeToolTip": "MvcPrac\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:54:28.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SliderUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewModels\\Slider\\SliderUIVM.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeToolTip": "MvcPrac\\ViewModels\\Slider\\SliderUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:54:16.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Slider.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T12:07:10.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T14:44:10.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LayoutService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\LayoutService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\LayoutService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\LayoutService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\LayoutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:17:34.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T13:42:42.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T12:07:49.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T14:30:59.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20251224141327_AddSettingsTable.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251224141327_AddSettingsTable.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Migrations\\20251224141327_AddSettingsTable.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251224141327_AddSettingsTable.cs",
+              "RelativeToolTip": "MvcPrac\\Migrations\\20251224141327_AddSettingsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:13:27.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Setting.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Setting.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\Setting.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\Setting.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\Setting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:07:13.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ISliderService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\Interfaces\\ISliderService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\Interfaces\\ISliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:51:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SliderService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\SliderService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\SliderService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\SliderService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\SliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:51:19.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TastimonialViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\TastimonialViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\TastimonialViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\TastimonialViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\TastimonialViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:30:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ISliderInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\Interfaces\\ISliderInfoService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\Interfaces\\ISliderInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:52:15.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SliderInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\SliderInfoService.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Services\\SliderInfoService.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Services\\SliderInfoService.cs",
+              "RelativeToolTip": "MvcPrac\\Services\\SliderInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:52:29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SliderInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\SliderInfo.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Models\\SliderInfo.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Models\\SliderInfo.cs",
+              "RelativeToolTip": "MvcPrac\\Models\\SliderInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:36:57.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20251224104831_New Migreationss.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251224104831_New Migreationss.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\Migrations\\20251224104831_New Migreationss.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Migrations\\20251224104831_New Migreationss.cs",
+              "RelativeToolTip": "MvcPrac\\Migrations\\20251224104831_New Migreationss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T10:48:31.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\BestSaler\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\BestSaler\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\BestSaler\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\BestSaler\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:20:18.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FeatureViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FeatureViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\FeatureViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FeatureViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\FeatureViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T14:59:12.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\appsettings.json",
+              "RelativeDocumentMoniker": "MvcPrac\\appsettings.json",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\appsettings.json",
+              "RelativeToolTip": "MvcPrac\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T13:42:39.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MvcPrac\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\appsettings.Development.json",
+              "RelativeToolTip": "MvcPrac\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T13:48:06.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BestSalerViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\BestSalerViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\BestSalerViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\BestSalerViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\BestSalerViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:29:48.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "VesitableViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\VesitableViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\VesitableViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\VesitableViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\VesitableViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:18:25.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FeatureSectionViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FeatureSectionViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\FeatureSectionViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FeatureSectionViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\FeatureSectionViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:03:31.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FactViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FactViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\FactViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\FactViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\FactViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:30:07.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BannerViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\BannerViewComponent.cs",
+              "RelativeDocumentMoniker": "MvcPrac\\ViewComponents\\BannerViewComponent.cs",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\ViewComponents\\BannerViewComponent.cs",
+              "RelativeToolTip": "MvcPrac\\ViewComponents\\BannerViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:29:31.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\FeatureSection\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\FeatureSection\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\FeatureSection\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\FeatureSection\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T14:52:07.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Fact\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Fact\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Fact\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Fact\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:21:46.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Tastimonial\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Tastimonial\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Tastimonial\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Tastimonial\\Default.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowGYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:21:20.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:19:37.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Feature\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Feature\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Feature\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Feature\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:10:39.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Vesitable\\Default.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\Shared\\Components\\Vesitable\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\Shared\\Components\\Vesitable\\Default.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\Shared\\Components\\Vesitable\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:17:37.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MvcPrac\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Classtime\\Desktop\\SdProject\\TempComponent\\MvcPrac\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MvcPrac\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T13:42:37.356Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿@model ProductUIVM
+
+<div class="col-md-6 col-lg-4 col-xl-3">
+    <div class="rounded position-relative fruite-item">
+        <div class="fruite-img">
+            <img src="~/assets/img/@Model.MainImage"
+                 class="img-fluid w-100 rounded-top" />
+        </div>
+
+        <div class="p-4 border border-secondary border-top-0 rounded-bottom">
+            <h4>@Model.Title</h4>
+            <p>@Model.Description</p>
+
+            <div class="d-flex justify-content-between">
+                <p class="text-dark fs-5 fw-bold mb-0">
+                    $@Model.Price
+                </p>
+                <a href="#" class="btn border border-secondary rounded-pill px-3 text-primary">
+                    <i class="fa fa-shopping-bag me-2"></i>
+                    Add to cart
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
